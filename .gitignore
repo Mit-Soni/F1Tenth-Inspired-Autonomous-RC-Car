@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+results/latest_race.csv
+results/campaigns/
+results/magnetic_failure_log.jsonl
+slam_output/
+.DS_Store
+Thumbs.db

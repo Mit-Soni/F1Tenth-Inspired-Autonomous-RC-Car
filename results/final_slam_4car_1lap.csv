@@ -1,0 +1,5 @@
+algorithm,finished,finish_time_s,laps,progress_m,max_speed_m_s,crashed,reason,slam_scans,track,target_laps,simulated_time_s
+stanley,True,10.859999999999793,1,30.297933721086935,4.376105385283177,False,,122,Wide rounded rectangle,1,16.1
+pure_pursuit,True,12.319999999999762,1,30.289617007236107,4.0445370780693555,False,,134,Wide rounded rectangle,1,16.1
+mpc_lite,True,13.099999999999746,1,31.398403008262846,3.994527979031592,False,,141,Wide rounded rectangle,1,16.1
+magnetic_assist,False,,0,16.180656909299138,2.9136903557025495,True,track boundary contact,108,Wide rounded rectangle,1,16.1

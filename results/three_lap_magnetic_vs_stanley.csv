@@ -1,0 +1,3 @@
+algorithm,finished,finish_time_s,laps,progress_m,max_speed_m_s,crashed,reason,magnetic_failure_logged,slam_scans,track,target_laps,simulated_time_s
+magnetic,True,27.579999999999437,3,90.31216749069739,4.017600514827417,False,,False,261,Wide rounded rectangle,3,33.72
+stanley,True,30.719999999999672,3,90.89840890721584,4.364350108489317,False,,False,290,Wide rounded rectangle,3,33.72

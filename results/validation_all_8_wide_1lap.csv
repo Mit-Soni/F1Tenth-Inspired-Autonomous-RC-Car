@@ -1,0 +1,9 @@
+algorithm,finished,finish_time_s,laps,progress_m,max_speed_m_s,crashed,reason,slam_scans,track,target_laps,simulated_time_s
+stanley,True,10.5199999999998,1,30.287146314098,4.355761669314468,False,,119,Wide rounded rectangle,1,90.02
+pure_pursuit,True,12.239999999999764,1,30.296518319771486,4.029171916724515,False,,134,Wide rounded rectangle,1,90.02
+magnetic_assist,True,15.67999999999969,1,33.70285185669067,4.04461663200591,False,,162,Wide rounded rectangle,1,90.02
+wall_follow,False,,0,4.942168075650635,1.4955330870116939,False,,810,Wide rounded rectangle,1,90.02
+follow_gap,False,,0,2.0293848432088013,1.9761164767598014,True,car-to-car collision,61,Wide rounded rectangle,1,90.02
+hybrid,False,,0,6.712202910175779,2.486865879195023,True,track boundary contact,72,Wide rounded rectangle,1,90.02
+mpc_lite,False,,0,2.7088538625108,1.584869231359813,True,car-to-car collision,61,Wide rounded rectangle,1,90.02
+magnetic,False,,0,0.8311657510599844,1.6369571362623443,True,track boundary contact,43,Wide rounded rectangle,1,90.02

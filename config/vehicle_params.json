@@ -1,0 +1,20 @@
+{
+  "mass_kg": 1.05,
+  "length_m": 0.40,
+  "width_m": 0.22,
+  "wheelbase_m": 0.27,
+  "rear_wheel_radius_m": 0.05,
+  "max_speed_m_s": 5.0,
+  "min_speed_m_s": 0.0,
+  "motor_voltage_v": 7.4,
+  "max_steer_deg": 25.0,
+  "servo_rate_deg_s": 150.0,
+  "max_drive_accel_m_s2": 1.7,
+  "max_brake_accel_m_s2": 2.4,
+  "tire_friction_mu": 0.78,
+  "rolling_resistance": 0.025,
+  "drag_area_m2": 0.035,
+  "air_density_kg_m3": 1.225,
+  "gravity_m_s2": 9.81,
+  "speed_kp": 2.4
+}
